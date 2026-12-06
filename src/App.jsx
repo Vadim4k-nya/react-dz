@@ -14,6 +14,14 @@ import InputFunction from "./58-InputFunction";
 import InputSeveral from "./59-InputSeveral";
 import FormsData from "./60-FormsData";
 import FormsTextarea from "./61-FormsTextarea";
+import SelectIntro from "./64-SelectIntro";
+import SelectArray from "./65-SelectArray";
+import SelectValue from "./66-SelectValue";
+import SelectArrayValue from "./67-SelectArrayValue";
+import FormsRadio from "./68-FormsRadio";
+import FormsDefaultValues from "./69-FormsDefaultValues";
+import FormsArrayInputsBinding from "./70-FormsArrayInputsBinding";
+import FormsObjectInputsBinding from "./71-FormsObjectInputsBinding";
 
 const App = () => {
   return <div>
@@ -33,6 +41,14 @@ const App = () => {
     <InputSeveral />
     <FormsData />
     <FormsTextarea />
+    <SelectIntro />
+    <SelectArray />
+    <SelectValue />
+    <SelectArrayValue />
+    <FormsRadio />
+    <FormsDefaultValues />
+    <FormsArrayInputsBinding />
+    <FormsObjectInputsBinding />
   </div>
 }
 
